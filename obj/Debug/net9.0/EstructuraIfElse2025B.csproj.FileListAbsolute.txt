@@ -1,0 +1,28 @@
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.exe
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.deps.json
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.runtimeconfig.json
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.pdb
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.AssemblyInfoInputs.cache
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.AssemblyInfo.cs
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.csproj.CoreCompileInputs.cache
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\refint\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.pdb
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.genruntimeconfig.cache
+C:\Users\Pao\Desktop\Programacion orientada a eventos\EstructuraIfElse2025B\obj\Debug\net9.0\ref\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.exe
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.deps.json
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.runtimeconfig.json
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\bin\Debug\net9.0\EstructuraIfElse2025B.pdb
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.AssemblyInfoInputs.cache
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.AssemblyInfo.cs
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.csproj.CoreCompileInputs.cache
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\refint\EstructuraIfElse2025B.dll
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.pdb
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\EstructuraIfElse2025B.genruntimeconfig.cache
+C:\Users\Pao\Desktop\Programacion orientada a eventos\2. EstructuraIfElse2025B\obj\Debug\net9.0\ref\EstructuraIfElse2025B.dll
